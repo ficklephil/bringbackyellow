@@ -4,6 +4,10 @@
   slug: loft
 - name: Loft Bathroom
   slug: loft-bathroom
+- name: Loft Alcove Unit Build
+  slug: loft-alcove-unit-build
+  # shows the heading before any photos are added; remove once they are
+  coming_soon: true
 - name: Hallway
   slug: hallway
 - name: Front Room

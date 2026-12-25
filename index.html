@@ -27,5 +27,8 @@ header:
   {% if photos contains '<img' %}
   <h2 class="room" id="{{ room.slug }}">{{ room.name }}</h2>
   <div class="gallery-grid">{{ photos }}</div>
+  {% elsif room.coming_soon %}
+  <h2 class="room" id="{{ room.slug }}">{{ room.name }}</h2>
+  <p>Photos coming soon.</p>
   {% endif %}
 {% endfor %}
