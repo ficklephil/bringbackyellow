@@ -1,0 +1,49 @@
+# One entry per picture on the Loft Alcove Unit Build page, shown in this order.
+- image: 01-sketchup-plan.jpg
+  width: 1496
+  height: 781
+  alt: "SketchUp plan of the stepped units with measurements and notes"
+  title: "Planned in SketchUp"
+  text: "I designed the unit in SketchUp first, with a stepped shape to follow the slope so no corner is wasted. The plan also shows the main measurements."
+- image: 02-sketchup-outline.jpg
+  width: 1496
+  height: 781
+  alt: "SketchUp line drawing of the storage units and how they fit under the slope"
+  title: "The plan in outline"
+  text: "The same plan as a line drawing. The first design would have been too heavy, so I reduced the width during the build."
+- image: 03-first-boxes.jpg
+  width: 972
+  height: 2000
+  alt: "Stepped MDF shelf unit beside a workbench with a drill, saw, glue and dowels"
+  title: "The first boxes"
+  text: "MDF, dowels and wood glue, with a dowel jig for the joints. The stepped shape starts to appear."
+- image: 04-testing-the-layout.jpg
+  width: 972
+  height: 2000
+  alt: "MDF boxes stacked in steps with tins of paint on top"
+  title: "Trying it for size"
+  text: "Paint tins stand in on the steps of the unfinished boxes."
+- image: 05-three-steps.jpg
+  width: 972
+  height: 2000
+  alt: "MDF unit with three stepped levels on a plywood floor"
+  title: "Taking shape"
+  text: "The top step is on, with a small lip around the edges."
+- image: 06-drilling.jpg
+  width: 1125
+  height: 2000
+  alt: "Man holding a drill beside the unfinished stepped unit"
+  title: "Still drilling"
+  text: "A few more holes to go before painting."
+- image: 07-painted-and-in-place.jpg
+  width: 2000
+  height: 972
+  alt: "White stepped bookcase with books, board games, wire birds and a plant under a sloping ceiling"
+  title: "Painted and in place"
+  text: "Painted white so it disappears into the wall, it now holds travel guides, board games, a plant and a pair of wire birds."
+- image: 08-on-wheels.jpg
+  width: 2000
+  height: 972
+  alt: "White stepped bookcase on wheels under a sloping ceiling with a roof window"
+  title: "On wheels"
+  text: "It sits on wheels, so it moves when I need to get into the internal loft space."
