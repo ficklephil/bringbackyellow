@@ -8,6 +8,12 @@ header:
 ---
 {% assign files = site.static_files | sort: 'path' %}
 {% for room in site.data.rooms %}
+  {% if room.page %}
+  <h2 class="room" id="{{ room.slug }}">{{ room.name }}</h2>
+  <p><a class="room-cover" href="{{ room.page | relative_url }}"><img src="{{ room.cover | relative_url }}" alt="{{ room.name }}" loading="lazy"></a></p>
+  <p><a class="btn btn--primary btn--large" href="{{ room.page | relative_url }}">See how the table was made</a></p>
+  {% continue %}
+  {% endif %}
   {% assign folder = '/assets/images/' | append: room.slug | append: '/' %}
   {% capture photos %}
     {% for file in files %}

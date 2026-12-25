@@ -10,6 +10,9 @@
   slug: front-room
 - name: Front Room Table
   slug: front-room-table
+  # this room has its own page; the home page shows one photo linking to it
+  page: /front-room-table/
+  cover: /assets/images/front-room-table/09-finished-table.jpg
 - name: Living Room
   slug: living-room
 - name: Kitchen
