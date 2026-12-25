@@ -1,22 +1,25 @@
 ---
-layout: default
+layout: splash
+title: "Bring Back Yellow"
+excerpt: "A room-by-room case for more yellow."
+header:
+  overlay_image: /assets/images/front-room-table/10-stained-glass.jpg
+  overlay_filter: 0.35
 ---
+{% assign files = site.static_files | sort: 'path' %}
 {% for room in site.data.rooms %}
-<section id="{{ room.slug }}">
-  <h2>{{ room.name }}</h2>
-  <div class="gallery">
-    {% assign folder = '/assets/images/' | append: room.slug | append: '/' %}
-    {% assign count = 0 %}
-    {% assign files = site.static_files | sort: 'path' %}
+  {% assign folder = '/assets/images/' | append: room.slug | append: '/' %}
+  {% capture photos %}
     {% for file in files %}
       {% assign ext = file.extname | downcase %}
       {% if file.path contains folder %}{% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' or ext == '.gif' %}
-        {% assign count = count | plus: 1 %}
         {% assign alt = file.basename | replace: '-', ' ' | replace: '_', ' ' %}
         <a href="{{ file.path | relative_url }}"><img src="{{ file.path | relative_url }}" alt="{{ room.name }}: {{ alt }}" loading="lazy"></a>
       {% endif %}{% endif %}
     {% endfor %}
-  </div>
-  {% if count == 0 %}<p class="empty">Pictures coming soon.</p>{% endif %}
-</section>
+  {% endcapture %}
+  {% if photos contains '<img' %}
+  <h2 class="room" id="{{ room.slug }}">{{ room.name }}</h2>
+  <div class="gallery-grid">{{ photos }}</div>
+  {% endif %}
 {% endfor %}
