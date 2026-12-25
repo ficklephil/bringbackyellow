@@ -8,6 +8,8 @@
   slug: hallway
 - name: Front Room
   slug: front-room
+- name: Front Room Table
+  slug: front-room-table
 - name: Living Room
   slug: living-room
 - name: Kitchen
