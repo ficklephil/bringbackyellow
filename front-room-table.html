@@ -1,0 +1,28 @@
+---
+layout: splash
+title: Front Room Table
+permalink: /front-room-table/
+---
+<div class="intro">
+  <h1>Front Room Table</h1>
+  <!-- Heading paragraph: replace this placeholder with the real text -->
+  <p>Lorem ipsum dolor sit amet,<br>
+  consectetur adipiscing elit.<br>
+  Sed do eiusmod tempor incididunt<br>
+  ut labore et dolore magna aliqua.<br>
+  Ut enim ad minim veniam,<br>
+  quis nostrud exercitation ullamco.<br>
+  Duis aute irure dolor in velit.<br>
+  Excepteur sint occaecat cupidatat.</p>
+</div>
+
+{% for item in site.data.front_room_table %}
+  {% assign src = '/assets/images/front-room-table/' | append: item.image %}
+  <div class="{% cycle 'story', 'story story--flip' %}">
+    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.title }}" loading="lazy"></a>
+    <div>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+{% endfor %}
