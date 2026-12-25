@@ -1,0 +1,12 @@
+# Menu links. Add a room here once it has pictures.
+main:
+  - title: "Loft"
+    url: "/#loft"
+  - title: "Loft Bathroom"
+    url: "/#loft-bathroom"
+  - title: "Front Room"
+    url: "/#front-room"
+  - title: "Front Room Table"
+    url: "/#front-room-table"
+  - title: "Kitchen"
+    url: "/#kitchen"
