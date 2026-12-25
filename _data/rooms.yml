@@ -6,6 +6,8 @@
   slug: loft-bathroom
 - name: Hallway
   slug: hallway
+- name: Front Room
+  slug: front-room
 - name: Living Room
   slug: living-room
 - name: Kitchen
