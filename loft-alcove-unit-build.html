@@ -1,0 +1,24 @@
+---
+layout: splash
+title: "Loft Alcove Unit Build: DIY storage for a sloping ceiling"
+description: "How I designed in SketchUp and built a stepped MDF storage unit on wheels to fit under a sloping loft ceiling."
+permalink: /loft-alcove-unit-build/
+header:
+  og_image: /assets/images/loft-alcove-unit-build/07-painted-and-in-place.jpg
+  og_image_alt: "White stepped bookcase fitted under a sloping ceiling"
+---
+<div class="intro">
+  <h1>Loft Alcove Unit Build</h1>
+  <p>Nothing off the shelf fits an angle like this, so I made my own: DIY built-in storage for a sloping ceiling. Here is the SketchUp plan, the build and the finished unit.</p>
+</div>
+
+{% for item in site.data.loft_alcove_unit %}
+  {% assign src = '/assets/images/loft-alcove-unit-build/' | append: item.image %}
+  <div class="{% cycle 'story', 'story story--flip' %}">
+    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
+    <div>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+{% endfor %}

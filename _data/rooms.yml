@@ -4,6 +4,11 @@
   slug: loft
 - name: Loft Bathroom
   slug: loft-bathroom
+- name: Loft Alcove Unit Build
+  slug: loft-alcove-unit-build
+  page: /loft-alcove-unit-build/
+  cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
+  button: See how the unit was built
 - name: Hallway
   slug: hallway
 - name: Front Room
@@ -13,6 +18,7 @@
   # this room has its own page; the home page shows one photo linking to it
   page: /front-room-table/
   cover: /assets/images/front-room-table/09-finished-table.jpg
+  button: See how the table was made
 - name: Living Room
   slug: living-room
 - name: Kitchen
