@@ -1,0 +1,10 @@
+title: Bring Back Yellow
+description: A room-by-room case for more yellow.
+# Served from https://<username>.github.io/bringbackyellow/
+# Set baseurl to "" if you use a custom domain.
+baseurl: "/bringbackyellow"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
