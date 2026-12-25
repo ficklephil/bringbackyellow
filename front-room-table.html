@@ -1,6 +1,10 @@
 ---
 layout: splash
-title: Front Room Table
+title: "Front Room Table: an upcycled stained glass door"
+description: "How an old door with a stained glass rose became a green and pink dining table with hairpin legs, told in 13 photos."
+header:
+  og_image: /assets/images/front-room-table/09-finished-table.jpg
+  og_image_alt: "Green and pink table made from a stained glass door, in a bay window"
 permalink: /front-room-table/
 ---
 <div class="intro">
@@ -18,7 +22,7 @@ permalink: /front-room-table/
 {% for item in site.data.front_room_table %}
   {% assign src = '/assets/images/front-room-table/' | append: item.image %}
   <div class="{% cycle 'story', 'story story--flip' %}">
-    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.title }}" loading="lazy"></a>
+    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="1500" height="2000" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
     <div>
       <h2>{{ item.title }}</h2>
       <p>{{ item.text }}</p>
