@@ -1,0 +1,22 @@
+# One entry per room, shown in this order.
+# "slug" must match a folder name in assets/images/
+- name: Loft
+  slug: loft
+- name: Loft Bathroom
+  slug: loft-bathroom
+- name: Hallway
+  slug: hallway
+- name: Living Room
+  slug: living-room
+- name: Kitchen
+  slug: kitchen
+- name: Dining Room
+  slug: dining-room
+- name: Bedroom
+  slug: bedroom
+- name: Bathroom
+  slug: bathroom
+- name: Study
+  slug: study
+- name: Garden
+  slug: garden
