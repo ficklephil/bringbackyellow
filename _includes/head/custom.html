@@ -15,10 +15,11 @@
   .room-cover { display: block; }
   .room-cover img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
   /* Front Room Table page: photo and text swap sides on each row */
-  .intro { max-width: 40rem; margin: 0 auto 3rem; padding-top: 2.5rem; text-align: center; font-size: 1.1em; }
-  .story { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; max-width: 68rem; margin: 0 auto 4rem; clear: both; }
+  .intro { max-width: 68rem; margin: 0 auto 3rem; padding-top: 2.5rem; font-size: 1.1em; }
+  .story { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; max-width: 68rem; margin: 0 auto 4rem; clear: both; }
+  .story > a { display: block; line-height: 0; }
   .story img { display: block; width: 100%; height: auto; border-radius: 6px; }
-  .story h2 { margin-top: 0; border: 0; }
+  .story h2 { margin-top: 0; line-height: 1; border: 0; }
   .story > div { font-size: 1.1em; }
   .story--flip > a { order: 2; }
   @media (max-width: 48em) {
