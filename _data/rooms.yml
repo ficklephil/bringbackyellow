@@ -25,10 +25,10 @@
   page: /front-room-table/
   cover: /assets/images/front-room-table/09-finished-table.jpg
   button: See how the table was made
-- name: Ground Floor Middle Room
-  slug: ground-floor-middle-room
-  page: /ground-floor-middle-room/
-  cover: /assets/images/ground-floor-middle-room/03-rug-and-mirror.jpg
+- name: Middle Room
+  slug: middle-room
+  page: /middle-room/
+  cover: /assets/images/middle-room/03-rug-and-mirror.jpg
   button: Visit the middle room
 - name: Living Room
   slug: living-room
