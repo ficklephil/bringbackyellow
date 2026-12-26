@@ -30,6 +30,13 @@
   .bby-nav .site-title { margin-right: auto; display: flex; align-items: center; gap: .5rem; min-width: 0; }
   .site-title__icon { flex: none; width: 44px; height: 44px; }
   .site-title__name { display: block; width: 270px; max-width: 100%; height: auto; min-width: 0; }
+  .bby-nav .site-title picture { display: flex; min-width: 0; }
+  @media (min-width: 40.0625em) {
+    .bby-nav .site-title { gap: 1rem; }
+    .site-title__icon { width: auto; height: 88px; }
+    .site-title__name { width: auto; height: 58px; }
+    h2.room { scroll-margin-top: 9rem; }
+  }
   .bby-nav__groups { display: flex; gap: 2rem; }
   .bby-menu { position: relative; margin: 0; }
   .bby-menu summary { cursor: pointer; list-style: none; padding: .25rem 0; }
