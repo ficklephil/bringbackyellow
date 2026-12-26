@@ -34,6 +34,9 @@
   slug: living-room
 - name: Kitchen
   slug: kitchen
+  page: /kitchen/
+  cover: /assets/images/kitchen/08-finished-galley.jpg
+  button: See the kitchen take shape
 - name: Dining Room
   slug: dining-room
 - name: Bedroom

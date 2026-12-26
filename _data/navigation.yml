@@ -15,7 +15,7 @@ main:
   - title: "Ground Floor Middle Room"
     url: "/ground-floor-middle-room/"
   - title: "Kitchen"
-    url: "/#kitchen"
+    url: "/kitchen/"
   - title: "Middle Floor Bathroom"
     url: "/middle-floor-bathroom/"
   - title: "Windows"
