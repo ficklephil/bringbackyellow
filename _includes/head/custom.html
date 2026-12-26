@@ -1,5 +1,5 @@
 <!-- browser tab and home screen icons -->
-<link rel="icon" href="{{ '/assets/images/logo/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/images/logo/icon-square.svg' | relative_url }}" type="image/svg+xml">
 <link rel="alternate icon" href="{{ '/assets/images/logo/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ '/assets/images/logo/apple-touch-icon.png' | relative_url }}">
 <!-- Roboto, served from this site (no requests to Google Fonts) -->
@@ -28,11 +28,11 @@
   .bby-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; position: relative; }
   .bby-nav a, .bby-nav summary { color: #211d12; text-decoration: none; }
   .bby-nav .site-title { margin-right: auto; display: flex; align-items: center; gap: .5rem; min-width: 0; }
-  .site-title__icon { flex: none; width: 44px; height: 44px; }
+  .site-title__icon { flex: none; width: 48px; height: auto; }
   .site-title__name { display: block; width: 224px; max-width: 100%; height: auto; min-width: 0; }
   @media (min-width: 40.0625em) {
     .bby-nav .site-title { gap: 1rem; }
-    .site-title__icon { width: 52px; height: 52px; }
+    .site-title__icon { width: 58px; }
     .site-title__name { width: 280px; }
     h2.room { scroll-margin-top: 7rem; }
   }
