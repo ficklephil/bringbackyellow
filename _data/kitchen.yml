@@ -1,0 +1,73 @@
+# One entry per photo on the Kitchen page, shown in this order.
+- image: 01-before-from-the-hall.jpg
+  width: 1196
+  height: 2000
+  alt: "Kitchen doorway before the work, with terracotta floor tiles and bare walls"
+  title: "Before: from the hall"
+  text: "A terracotta floor, bare plaster and a first strip of patterned tile at the door."
+- image: 02-stripped-back.jpg
+  width: 2000
+  height: 1196
+  alt: "Stripped out kitchen with bare plaster and copper pipes"
+  title: "Stripped back"
+  text: "Units out, pipes showing and the sink propped up, looking back to the front door."
+- image: 03-laying-the-floor.jpg
+  width: 1196
+  height: 2000
+  alt: "New patterned floor tiles with a tile cutter, bucket and sink on wooden legs"
+  title: "Laying the floor"
+  text: "The patterned tiles go down, with the tile cutter and hammer still to hand."
+- image: 04-worktop-arrives.jpg
+  width: 1196
+  height: 2000
+  alt: "A man marking up a long wooden worktop in the kitchen doorway"
+  title: "The worktop arrives"
+  text: "A long length of wooden worktop is marked up beneath the new white walls."
+- image: 05-worktop-on.jpg
+  width: 1196
+  height: 2000
+  alt: "Wooden worktop with hob fitted over open units and a washing machine"
+  title: "Worktop on"
+  text: "The worktop sits on the new carcasses, with the hob in and the washing machine tucked under."
+- image: 06-new-door-and-tiles.jpg
+  width: 2000
+  height: 972
+  alt: "Oak door between worktops with half finished white wall tiles"
+  title: "A new door and tiles"
+  text: "An oak door goes up while the white wall tiles are still held by spacers."
+- image: 07-metro-tiles.jpg
+  width: 2000
+  height: 972
+  alt: "White brick pattern tiles with spacers above a wooden worktop"
+  title: "Metro tiles"
+  text: "Brick-pattern tiles with dark lines, waiting on their grout."
+- image: 08-finished-galley.jpg
+  width: 1125
+  height: 2000
+  alt: "Finished galley kitchen with dark cabinets, wooden worktops and patterned floor"
+  title: "The finished galley"
+  text: "Dark cabinets, warm wood and the patterned floor leading through to the next room."
+- image: 11-the-oak-door.jpg
+  width: 1125
+  height: 2000
+  alt: "Closed oak door with a fire blanket, red clock and framed ramen print"
+  title: "The oak door"
+  text: "Door closed, fire blanket in reach and a ramen print on the wall."
+- image: 12-worktop-and-plate.jpg
+  width: 1125
+  height: 2000
+  alt: "Long wooden worktop with a glazed plate, dog jar and fridge covered in postcards"
+  title: "Worktop and plate"
+  text: "A glazed plate and a dog jar sit under the glass-fronted cabinets."
+- image: 14-fridge-gallery.jpg
+  width: 1125
+  height: 2000
+  alt: "Fridge covered in colourful postcards, stickers and magnets"
+  title: "The fridge gallery"
+  text: "Postcards, stickers and magnets cover two sides of the fridge."
+- image: 16-the-dog-jar.jpg
+  width: 1125
+  height: 2000
+  alt: "Speckled ceramic dog jar in front of white wall tiles"
+  title: "The dog jar"
+  text: "A closer look at the speckled ceramic dog against white tiles."
