@@ -1,2 +1,61 @@
-# One entry per photo (image, alt, title, text), shown in this order.
-[]
+# One entry per photo on the Middle Floor Bathroom page, shown in this order.
+- image: 01-knocking-through.jpg
+  width: 972
+  height: 2000
+  alt: "Partly demolished wall between a toilet and a basin, with rubble on the floor"
+  title: "Knocking through"
+  text: "The wall between the toilet and the basin comes down, turning two small rooms into one."
+- image: 02-sketchup-design.jpg
+  width: 2000
+  height: 1232
+  alt: "SketchUp plan of the bathroom seen from above"
+  title: "The design"
+  text: "Planned in SketchUp: toilet and basin under the window, the bath along one side and a hexagon tiled floor."
+- image: 03-tiling.jpg
+  width: 972
+  height: 2000
+  alt: "White tiles going up around a bath on a timber frame"
+  title: "Tiling"
+  text: "Metro tiles go up in a brick pattern under the window and herringbone beside the bath."
+- image: 04-from-the-door.jpg
+  width: 1125
+  height: 2000
+  alt: "Finished bathroom seen from the doorway"
+  title: "From the door"
+  text: "The finished room, with the yellow window reveal, a tall leafy plant and a sunburst rug."
+- image: 05-basin-wall.jpg
+  width: 1125
+  height: 2000
+  alt: "Toilet, wall-hung basin unit and end of the bath under a wide window"
+  title: "Under the window"
+  text: "The layout from the plan, now real: toilet, wall-hung unit and bath side by side."
+- image: 06-vanity.jpg
+  width: 1125
+  height: 2000
+  alt: "Round-edged white basin on a wooden wall-hung unit with a black tap"
+  title: "The basin unit"
+  text: "An oval basin sits on a wood unit with a black tap, a black handle and open shelves for books."
+- image: 07-bath-and-screen.jpg
+  width: 1125
+  height: 2000
+  alt: "Bath with a glass screen, rain shower and black towel radiator"
+  title: "Bath and screen"
+  text: "A glass screen with a black frame, herringbone tiles and a black towel radiator alongside."
+- image: 08-rain-shower.jpg
+  width: 1125
+  height: 2000
+  alt: "Chrome rain shower over a white bath"
+  title: "Rain shower"
+  text: "A large chrome shower head over the bath, with a hand shower below."
+- image: 09-taps.jpg
+  width: 1125
+  height: 2000
+  alt: "Traditional chrome shower controls and bath taps with a rubber duck"
+  title: "Taps and a duck"
+  text: "Traditional chrome fittings with white handles, watched over by a rubber duck in a diving mask."
+- image: 10-mirror-and-radiator.jpg
+  width: 1125
+  height: 2000
+  alt: "Mirror above a black towel radiator"
+  title: "The mirror"
+  text: "A rounded mirror above the radiator looks back at the window, the plant and the whale."

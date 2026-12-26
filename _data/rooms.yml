@@ -32,6 +32,9 @@
   slug: bedroom
 - name: Middle Floor Bathroom
   slug: middle-floor-bathroom
+  page: /middle-floor-bathroom/
+  cover: /assets/images/middle-floor-bathroom/05-basin-wall.jpg
+  button: See the bathroom come together
 - name: Study
   slug: study
 - name: Garden
