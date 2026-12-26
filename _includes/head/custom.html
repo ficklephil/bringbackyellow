@@ -52,7 +52,7 @@
     .bby-nav__burger { display: block; position: static; }
     .bby-nav__burger summary { padding: 0 .25rem; }
     .bby-nav__sheet { left: 0; max-height: calc(100vh - 6rem); overflow-y: auto; }
-    .bby-nav__sheet p { margin: .5rem 1rem .25rem; text-transform: uppercase; }
+    .bby-nav__sheet p { margin: .5rem 1rem .25rem; padding-bottom: .25rem; border-bottom: 1px solid #e8e2d4; color: #8a8272; text-transform: uppercase; }
   }
   .page__footer, .page__footer a, .page__footer-copyright { color: #211d12; }
   .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; clear: both; }
@@ -101,4 +101,5 @@
   @media (min-width: 40.0625em) {
     .page__hero--overlay:has(.hero-title) .wrapper { padding-top: 7.5rem; padding-bottom: 7.5rem; text-align: center; }
   }
+  .bby-nav__groups, .bby-nav__burger .bby-nav__sheet, .bby-nav__sheet * { text-transform: uppercase; }
 </style>
