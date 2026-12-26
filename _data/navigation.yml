@@ -1,7 +1,7 @@
 # Menu links. Add a room here once it has pictures.
 main:
-  - title: "Entrance Hall"
-    url: "/entrance-hall/"
+  - title: "Hallway"
+    url: "/hallway/"
   - title: "Loft"
     url: "/#loft"
   - title: "Loft Bathroom"
