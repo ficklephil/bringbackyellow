@@ -25,11 +25,8 @@
   {% if page.header.overlay_color or page.header.overlay_image %}
     <div class="wrapper">
       <h1 id="page-title" class="page__title" itemprop="headline">
-        {% if page.header.hero_logo %}
-          <span class="hero-logo">
-            <img class="hero-logo__mark" src="{{ '/assets/images/logo/logo.svg' | relative_url }}" alt="">
-            <img class="hero-logo__name" src="{{ '/assets/images/logo/wordmark-stacked-white.svg' | relative_url }}" alt="{{ page.title }}">
-          </span>
+        {% if page.header.hero_title %}
+          <span class="hero-title">{{ page.header.hero_title }}</span>
         {% else %}
         {% if paginator and site.paginate_show_page_num %}
           {{ site.title }}{% unless paginator.page == 1 %} {{ site.data.ui-text[locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}
