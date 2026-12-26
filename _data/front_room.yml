@@ -1,0 +1,49 @@
+# One entry per photo on the Front Room page, shown in this order.
+- image: 01-from-the-doorway.jpg
+  alt: "Front room seen from the doorway with table football on a rug"
+  title: "From the doorway"
+  text: "The view on the way in: herringbone floor, a brass chandelier, and table football in the middle of the room."
+- image: 02-fireplace-and-shelves.jpg
+  alt: "Mirror on the chimney breast between two tall bookshelves"
+  title: "The chimney breast"
+  text: "A long curved mirror hangs between two tall bookshelves, with a leafy plant and a floor lamp in front."
+- image: 03-table-football.jpg
+  alt: "Table football with orange legs on a rug in the sunlight"
+  title: "Kick-off"
+  text: "The table football stands on its thin orange legs, catching the sun in front of the shelves."
+- image: 06-mirror-and-lamp.jpg
+  alt: "Mirror, floor lamp and plant beside the bookshelves"
+  title: "Afternoon light"
+  text: "With the table football out of the way, sunlight stretches across the floor to the white cubes of books."
+- image: 07-lamp-and-prints.jpg
+  alt: "Floor lamp, framed posters and table football"
+  title: "Lamp and posters"
+  text: "A pleated floor lamp stands over a row of framed posters waiting to go up."
+- image: 08-framed-art.jpg
+  alt: "Four framed artworks on a white wall"
+  title: "On the wall"
+  text: "Four white frames: a set of small prints, a portrait in reds and purples, a fruit study and a line about books."
+- image: 09-calathea.jpg
+  alt: "Striped calathea leaves in a terracotta pot inside a green pot"
+  title: "The calathea"
+  text: "Striped leaves up close, in a terracotta pot set inside a scalloped green one."
+- image: 10-book-stack.jpg
+  alt: "A stack of books on a white shelf"
+  title: "The reading pile"
+  text: "Science, design, history and a novel, stacked in the sun."
+- image: 12-posters.jpg
+  alt: "Three framed posters leaning against the wall"
+  title: "Waiting to be hung"
+  text: "Two portraits and a bold text print lean against the wall."
+- image: 13-books-on-the-table.jpg
+  alt: "Books stacked on the stained glass table"
+  title: "Books on the table"
+  text: "A small pile of books resting on the glass top, with the colours of the table behind."
+- image: 14-bay-window-in-the-mirror.jpg
+  alt: "Bay window reflected in the curved mirror"
+  title: "Through the looking glass"
+  text: "The mirror gathers up the bay window, the curtain and the table from across the room."
+- image: 15-bookshelf.jpg
+  alt: "Tall white ladder bookshelf beside a green curtain"
+  title: "Shelves of everything"
+  text: "Paperbacks up top, board games below and a green velvet curtain alongside."
