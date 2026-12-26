@@ -1,3 +1,7 @@
+<!-- browser tab and home screen icons -->
+<link rel="icon" href="{{ '/assets/images/logo/icon-square.svg' | relative_url }}" type="image/svg+xml">
+<link rel="alternate icon" href="{{ '/assets/images/logo/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ '/assets/images/logo/apple-touch-icon.png' | relative_url }}">
 <!-- Roboto, served from this site (no requests to Google Fonts) -->
 <style>
   @font-face { font-family: 'Roboto'; font-style: normal; font-weight: 100 900; font-display: swap;
@@ -19,28 +23,36 @@
 </style>
 <style>
   html { scroll-behavior: smooth; }
-  .masthead { background: #ffc914; border-bottom: 0; position: sticky; top: 0; }
+  .masthead { background: #fff; border-bottom: 1px solid #e8e2d4; position: sticky; top: 0; }
   .masthead { z-index: 20; }
   .bby-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; position: relative; }
   .bby-nav a, .bby-nav summary { color: #211d12; text-decoration: none; }
-  .bby-nav .site-title { margin-right: auto; text-transform: uppercase; }
+  .bby-nav .site-title { margin-right: auto; display: flex; align-items: center; gap: .5rem; min-width: 0; }
+  .site-title__icon { flex: none; width: 48px; height: auto; }
+  .site-title__name { display: block; width: 224px; max-width: 100%; height: auto; min-width: 0; }
+  @media (min-width: 40.0625em) {
+    .bby-nav .site-title { gap: 1rem; }
+    .site-title__icon { width: 58px; }
+    .site-title__name { width: 280px; }
+    h2.room { scroll-margin-top: 7rem; }
+  }
   .bby-nav__groups { display: flex; gap: 2rem; }
   .bby-menu { position: relative; margin: 0; }
   .bby-menu summary { cursor: pointer; list-style: none; padding: .25rem 0; }
   .bby-menu summary::-webkit-details-marker { display: none; }
-  .bby-nav__groups summary::after { content: " \25BE"; }
+  .bby-nav__groups summary::after { content: " \25BE"; color: #ffc914; }
   .bby-menu ul { list-style: none; margin: 0; padding: 0; }
   .bby-menu li { margin: 0; }
   .bby-menu li a { display: block; padding: .5rem 1rem; white-space: nowrap; }
   .bby-menu li a:hover { background: #ffedb0; }
-  .bby-nav__groups ul, .bby-nav__sheet { position: absolute; right: 0; top: calc(100% + .5rem); background: #fffaf0; box-shadow: 0 6px 20px rgba(0,0,0,.2); border-radius: 6px; padding: .5rem 0; }
+  .bby-nav__groups ul, .bby-nav__sheet { position: absolute; right: 0; top: calc(100% + .5rem); background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,.2); border-radius: 6px; padding: .5rem 0; }
   .bby-nav__burger { display: none; }
   @media (max-width: 40em) {
     .bby-nav__groups { display: none; }
     .bby-nav__burger { display: block; position: static; }
     .bby-nav__burger summary { padding: 0 .25rem; }
     .bby-nav__sheet { left: 0; max-height: calc(100vh - 6rem); overflow-y: auto; }
-    .bby-nav__sheet p { margin: .5rem 1rem .25rem; text-transform: uppercase; }
+    .bby-nav__sheet p { margin: .5rem 1rem .25rem; padding-bottom: .25rem; border-bottom: 2px solid #ffc914; color: #ffc914; text-transform: uppercase; }
   }
   .page__footer, .page__footer a, .page__footer-copyright { color: #211d12; }
   .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; clear: both; }
@@ -77,4 +89,17 @@
 <style>
   /* one size and weight for all text apart from the H1 and H2 headings */
   body *:not(h1, h2, h1 *, h2 *, i) { font-size: 1rem !important; font-weight: 400 !important; }
+  .footer-logo { display: flex; align-items: center; gap: .5rem; max-width: 1280px; margin: 0 auto; padding: 2rem 0 .75rem; }
+  .footer-logo__mark { display: block; flex: none; width: 48px; height: auto; }
+  .footer-logo__name { display: block; min-width: 0; width: 224px; height: auto; }
+  @media (min-width: 40.0625em) {
+    .footer-logo { gap: 1rem; }
+    .footer-logo__mark { width: 58px; }
+    .footer-logo__name { width: 280px; }
+  }
+  .page__hero--overlay:has(.hero-title) { background-position: 50% 57%; }
+  @media (min-width: 40.0625em) {
+    .page__hero--overlay:has(.hero-title) .wrapper { padding-top: 7.5rem; padding-bottom: 7.5rem; text-align: center; }
+  }
+  .bby-nav__groups, .bby-nav__burger .bby-nav__sheet, .bby-nav__sheet * { text-transform: uppercase; }
 </style>
