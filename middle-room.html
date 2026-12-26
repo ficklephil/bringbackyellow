@@ -1,14 +1,14 @@
 ---
 layout: splash
-title: "Ground Floor Middle Room: herringbone floor and pink evenings"
-description: "The ground floor middle room in 7 photos: herringbone floor, an oval mirror, a nest of tables, an orange sofa and pink lighting."
+title: "Middle Room: herringbone floor and pink evenings"
+description: "The middle room in 7 photos: herringbone floor, an oval mirror, a nest of tables, an orange sofa and pink lighting."
 header:
-  og_image: /assets/images/ground-floor-middle-room/03-rug-and-mirror.jpg
+  og_image: /assets/images/middle-room/03-rug-and-mirror.jpg
   og_image_alt: "Room with a grey rug, tall plant, floor lamp and oval mirror"
-permalink: /ground-floor-middle-room/
+permalink: /middle-room/
 ---
 <div class="intro">
-  <h1>Ground Floor Middle Room</h1>
+  <h1>Middle Room</h1>
   <!-- Heading paragraph: replace this placeholder with the real text -->
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
@@ -19,8 +19,8 @@ permalink: /ground-floor-middle-room/
   Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
 </div>
 
-{% for item in site.data.ground_floor_middle_room %}
-  {% assign src = '/assets/images/ground-floor-middle-room/' | append: item.image %}
+{% for item in site.data.middle_room %}
+  {% assign src = '/assets/images/middle-room/' | append: item.image %}
   <div class="{% cycle 'story', 'story story--flip' %}">
     <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
     <div>
