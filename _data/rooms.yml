@@ -30,8 +30,8 @@
   slug: dining-room
 - name: Bedroom
   slug: bedroom
-- name: Bathroom
-  slug: bathroom
+- name: Middle Floor Bathroom
+  slug: middle-floor-bathroom
 - name: Study
   slug: study
 - name: Garden
