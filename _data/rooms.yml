@@ -30,6 +30,11 @@
   slug: extension
   page: /extension/
   button: Visit the extension
+- name: Doors
+  slug: doors
+  page: /doors/
+  cover: /assets/images/doors/04-finished-oak.jpg
+  button: See the oak doors
 - name: Loft
   slug: loft
 - name: Loft Bathroom

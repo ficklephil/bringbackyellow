@@ -12,6 +12,8 @@ main:
     url: "/middle-room/"
   - title: "Extension"
     url: "/extension/"
+  - title: "Doors"
+    url: "/doors/"
   - title: "Loft"
     url: "/#loft"
   - title: "Loft Bathroom"
