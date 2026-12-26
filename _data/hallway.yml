@@ -1,8 +1,8 @@
-# One entry per photo on the Entrance Hall page, shown in this order.
+# One entry per photo on the Hallway page, shown in this order.
 - image: 01-the-front-door.jpg
   width: 1125
   height: 2000
-  alt: "Entrance hall looking towards a white front door, with the stairs on the left"
+  alt: "Hallway looking towards a white front door, with the stairs on the left"
   title: "Coming in"
   text: "Herringbone floor, a white front door and the stairs rising on the left, with a folding bike tucked underneath the games shelf."
 - image: 02-games-corner.jpg

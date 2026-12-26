@@ -1,14 +1,14 @@
 ---
 layout: splash
-title: "Entrance Hall: white stairs and a yellow window"
-description: "The entrance hall in 8 photos: the front door, a games corner, a stained glass rose, coats under the stairs and the way up."
+title: "Hallway: white stairs and a yellow window"
+description: "The hallway in 8 photos: the front door, a games corner, a stained glass rose, coats under the stairs and the way up."
 header:
-  og_image: /assets/images/entrance-hall/07-up-the-stairs.jpg
+  og_image: /assets/images/hallway/07-up-the-stairs.jpg
   og_image_alt: "White staircase leading up to a window in a yellow reveal"
-permalink: /entrance-hall/
+permalink: /hallway/
 ---
 <div class="intro">
-  <h1>Entrance Hall</h1>
+  <h1>Hallway</h1>
   <!-- Heading paragraph: replace this placeholder with the real text -->
   <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
@@ -19,8 +19,8 @@ permalink: /entrance-hall/
   Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
 </div>
 
-{% for item in site.data.entrance_hall %}
-  {% assign src = '/assets/images/entrance-hall/' | append: item.image %}
+{% for item in site.data.hallway %}
+  {% assign src = '/assets/images/hallway/' | append: item.image %}
   <div class="{% cycle 'story', 'story story--flip' %}">
     <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
     <div>
