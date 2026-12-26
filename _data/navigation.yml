@@ -16,3 +16,5 @@ main:
     url: "/#kitchen"
   - title: "Middle Floor Bathroom"
     url: "/middle-floor-bathroom/"
+  - title: "Windows"
+    url: "/windows/"

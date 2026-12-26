@@ -1,0 +1,43 @@
+# One entry per photo on the Windows page, shown in this order.
+- image: 01-a-pair-of-roses.jpg
+  width: 2000
+  height: 972
+  alt: "Two stained glass panels with red roses in a white window frame"
+  title: "A pair of roses"
+  text: "Two matching leaded panels, each with a red rose, a long amber stem and two green leaves."
+- image: 02-over-the-stairs.jpg
+  width: 972
+  height: 2000
+  alt: "Stained glass rose window beside a stair post, with bare plaster above"
+  title: "Over the stairs"
+  text: "The window during the works, with its colours reflected in the glossy top of the stair post."
+- image: 03-fresh-plaster.jpg
+  width: 972
+  height: 2000
+  alt: "Stained glass window in a freshly plastered reveal"
+  title: "Fresh plaster"
+  text: "New plaster frames the window. The leadwork stands out crisply against the textured glass."
+- image: 04-through-the-spindles.jpg
+  width: 972
+  height: 2000
+  alt: "Tall stained glass window seen behind new stair spindles"
+  title: "Through the spindles"
+  text: "New pine spindles go in on the landing, with the roses behind."
+- image: 05-up-the-new-stairs.jpg
+  width: 972
+  height: 2000
+  alt: "New wooden staircase with stained glass windows below and above"
+  title: "Up the new stairs"
+  text: "The new staircase climbs past one stained glass window towards another at the top."
+- image: 06-under-the-stairs.jpg
+  width: 972
+  height: 2000
+  alt: "Stained glass window with three visible roses beneath the slope of the stairs"
+  title: "Under the slope"
+  text: "The new flight cuts across one corner of the tall window."
+- image: 07-taped-for-painting.jpg
+  width: 972
+  height: 2000
+  alt: "Stained glass panes edged with blue masking tape"
+  title: "Taped for painting"
+  text: "Blue tape protects the edges of the glass while the frames get painted."

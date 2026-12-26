@@ -42,3 +42,8 @@
   slug: study
 - name: Garden
   slug: garden
+- name: Windows
+  slug: windows
+  page: /windows/
+  cover: /assets/images/windows/01-a-pair-of-roses.jpg
+  button: See the stained glass
