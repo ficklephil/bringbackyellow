@@ -10,12 +10,6 @@
   page: /hallway/
   cover: /assets/images/hallway/07-up-the-stairs.jpg
   button: Step inside the hallway
-- name: Front Room Table
-  slug: front-room-table
-  # this room has its own page; the home page shows one photo linking to it
-  page: /front-room-table/
-  cover: /assets/images/front-room-table/09-finished-table.jpg
-  button: See how the table was made
 - name: Kitchen
   slug: kitchen
   page: /kitchen/
@@ -30,25 +24,31 @@
   slug: extension
   page: /extension/
   button: Visit the extension
-- name: Doors
-  slug: doors
-  page: /doors/
-  cover: /assets/images/doors/04-finished-oak.jpg
-  button: See the oak doors
 - name: Loft
   slug: loft
 - name: Loft Bathroom
   slug: loft-bathroom
-- name: Loft Alcove Unit Build
-  slug: loft-alcove-unit-build
-  page: /loft-alcove-unit-build/
-  cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
-  button: See how the unit was built
 - name: Middle Floor Bathroom
   slug: middle-floor-bathroom
   page: /middle-floor-bathroom/
   cover: /assets/images/middle-floor-bathroom/05-basin-wall.jpg
   button: See the bathroom come together
+- name: Front Room Table
+  slug: front-room-table
+  # this room has its own page; the home page shows one photo linking to it
+  page: /front-room-table/
+  cover: /assets/images/front-room-table/09-finished-table.jpg
+  button: See how the table was made
+- name: Loft Alcove Unit Build
+  slug: loft-alcove-unit-build
+  page: /loft-alcove-unit-build/
+  cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
+  button: See how the unit was built
+- name: Doors
+  slug: doors
+  page: /doors/
+  cover: /assets/images/doors/04-finished-oak.jpg
+  button: See the oak doors
 - name: Windows
   slug: windows
   page: /windows/
