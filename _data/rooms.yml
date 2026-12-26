@@ -9,8 +9,11 @@
   page: /loft-alcove-unit-build/
   cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
   button: See how the unit was built
-- name: Hallway
-  slug: hallway
+- name: Entrance Hall
+  slug: entrance-hall
+  page: /entrance-hall/
+  cover: /assets/images/entrance-hall/07-up-the-stairs.jpg
+  button: Step inside the entrance hall
 - name: Front Room
   slug: front-room
   page: /front-room/

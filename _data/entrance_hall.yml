@@ -1,0 +1,49 @@
+# One entry per photo on the Entrance Hall page, shown in this order.
+- image: 01-the-front-door.jpg
+  width: 1125
+  height: 2000
+  alt: "Entrance hall looking towards a white front door, with the stairs on the left"
+  title: "Coming in"
+  text: "Herringbone floor, a white front door and the stairs rising on the left, with a folding bike tucked underneath the games shelf."
+- image: 02-games-corner.jpg
+  width: 1125
+  height: 2000
+  alt: "Shelves of board games beneath a small window beside a framed collage"
+  title: "The games corner"
+  text: "Board games, a yellow lantern and a plant, next to a frame of saved tickets and postcards."
+- image: 03-rose-and-elephant.jpg
+  width: 1125
+  height: 2000
+  alt: "Stained glass rose window with a wooden elephant on the sill"
+  title: "The rose and the elephant"
+  text: "A leaded rose in a yellow reveal, guarded by a small wooden elephant."
+- image: 04-coats-under-the-stairs.jpg
+  width: 1125
+  height: 2000
+  alt: "Coats, a bright yellow cycle helmet and a backpack hanging under the stairs"
+  title: "Under the stairs"
+  text: "Hooks along the side of the stairs hold coats, a bright yellow helmet and a backpack."
+- image: 05-hooks-and-cupboards.jpg
+  width: 1125
+  height: 2000
+  alt: "Coats and two backpacks on hooks above understairs cupboard doors"
+  title: "A hook for everything"
+  text: "Cupboard doors sit below the hooks, with white spindles running up above."
+- image: 06-oak-doors.jpg
+  width: 1125
+  height: 2000
+  alt: "Two oak panelled doors off a white hallway with a herringbone floor"
+  title: "Oak doors"
+  text: "Two panelled oak doors lead off the hall, warm against the white walls."
+- image: 07-up-the-stairs.jpg
+  width: 1125
+  height: 2000
+  alt: "White staircase with framed collages and a window in a yellow reveal"
+  title: "Going up"
+  text: "Painted white stairs climb towards the yellow window, past framed collections and photographs."
+- image: 08-the-turn.jpg
+  width: 1125
+  height: 2000
+  alt: "View up a white staircase to a framed collage and a yellow window reveal"
+  title: "Round the turn"
+  text: "At the turn, another frame of keepsakes catches the light from the window."
