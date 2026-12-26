@@ -2,15 +2,8 @@
   <div class="masthead__inner-wrap">
     <nav class="bby-nav" aria-label="Primary navigation">
       <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
-        <!-- wide screens: the full glass panel and stacked name; phones: the rose and one line -->
-        <picture>
-          <source media="(min-width: 40.0625em)" srcset="{{ '/assets/images/logo/logo.svg' | relative_url }}">
-          <img class="site-title__icon" src="{{ '/assets/images/logo/icon.svg' | relative_url }}" alt="">
-        </picture>
-        <picture>
-          <source media="(min-width: 40.0625em)" srcset="{{ '/assets/images/logo/wordmark-stacked.svg' | relative_url }}">
-          <img class="site-title__name" src="{{ '/assets/images/logo/wordmark.svg' | relative_url }}" alt="{{ site.title | escape }}">
-        </picture>
+        <img class="site-title__icon" src="{{ '/assets/images/logo/icon.svg' | relative_url }}" alt="">
+        <img class="site-title__name" src="{{ '/assets/images/logo/wordmark.svg' | relative_url }}" alt="{{ site.title | escape }}">
       </a>
 
       <!-- wide screens: one drop-down per group -->
