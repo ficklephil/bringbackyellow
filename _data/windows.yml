@@ -1,10 +1,4 @@
 # One entry per photo on the Windows page, shown in this order.
-- image: 01-a-pair-of-roses.jpg
-  width: 2000
-  height: 972
-  alt: "Two stained glass panels with red roses in a white window frame"
-  title: "A pair of roses"
-  text: "Two matching leaded panels, each with a red rose, a long amber stem and two green leaves."
 - image: 02-over-the-stairs.jpg
   width: 972
   height: 2000
