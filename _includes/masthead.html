@@ -6,9 +6,8 @@
       <!-- wide screens: one drop-down per group -->
       <div class="bby-nav__groups">
         {% for group in site.data.navigation.main %}
-          {% assign here = group.children | where: 'url', page.url %}
           <details class="bby-menu">
-            <summary{% if here.size > 0 %} class="is-current"{% endif %}><span>{{ group.title }}</span></summary>
+            <summary>{{ group.title }}</summary>
             <ul>
               {% for link in group.children %}
                 <li><a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}{% if link.url contains '#' %} data-scroll-ignore{% endif %}>{{ link.title }}</a></li>
