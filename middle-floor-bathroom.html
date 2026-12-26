@@ -1,7 +1,10 @@
 ---
 layout: splash
 title: "Middle Floor Bathroom"
-description: "The middle floor bathroom at Bring Back Yellow."
+description: "Knocking two small rooms into one bathroom: the design, the tiling and the finished room in 10 pictures."
+header:
+  og_image: /assets/images/middle-floor-bathroom/05-basin-wall.jpg
+  og_image_alt: "Finished bathroom with a wooden basin unit under a wide window"
 permalink: /middle-floor-bathroom/
 ---
 <div class="intro">
@@ -19,7 +22,7 @@ permalink: /middle-floor-bathroom/
 {% for item in site.data.middle_floor_bathroom %}
   {% assign src = '/assets/images/middle-floor-bathroom/' | append: item.image %}
   <div class="{% cycle 'story', 'story story--flip' %}">
-    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="1500" height="2000" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
+    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
     <div>
       <h2>{{ item.title }}</h2>
       <p>{{ item.text }}</p>
