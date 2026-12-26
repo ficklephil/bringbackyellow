@@ -1,9 +1,9 @@
 # Menu links, shown in this order.
 main:
-  - title: "Hallway"
-    url: "/hallway/"
   - title: "Front Room"
     url: "/front-room/"
+  - title: "Hallway"
+    url: "/hallway/"
   - title: "Front Room Table"
     url: "/front-room-table/"
   - title: "Kitchen"
