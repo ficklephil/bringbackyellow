@@ -5,11 +5,6 @@
   page: /front-room/
   cover: /assets/images/front-room/03-table-football.jpg
   button: Take a look around the front room
-- name: Hallway
-  slug: hallway
-  page: /hallway/
-  cover: /assets/images/hallway/07-up-the-stairs.jpg
-  button: Step inside the hallway
 - name: Kitchen
   slug: kitchen
   page: /kitchen/
@@ -20,6 +15,11 @@
   page: /middle-room/
   cover: /assets/images/middle-room/03-rug-and-mirror.jpg
   button: Visit the middle room
+- name: Hallway
+  slug: hallway
+  page: /hallway/
+  cover: /assets/images/hallway/07-up-the-stairs.jpg
+  button: Step inside the hallway
 - name: Extension
   slug: extension
   page: /extension/
