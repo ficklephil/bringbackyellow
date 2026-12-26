@@ -1,0 +1,61 @@
+# One entry per photo on the Doors page, shown in this order.
+- image: 01-three-oak-doors.jpg
+  width: 972
+  height: 2000
+  alt: Three bare oak doors on a freshly plastered landing
+  title: Three new oak doors
+  text: Four-panel oak doors, still pale and bare, fitted around a freshly plastered landing.
+- image: 02-across-the-bannister.jpg
+  width: 972
+  height: 2000
+  alt: Two bare oak doors seen past a newel post and new spindles
+  title: Across the bannister
+  text: Seen from the stairs, with new spindles going in and the old newel post waiting its turn.
+- image: 03-first-handle.jpg
+  width: 972
+  height: 2000
+  alt: Brushed steel lever handle on a bare oak door
+  title: The first handle
+  text: A brushed steel lever handle on the new oak.
+- image: 04-finished-oak.jpg
+  width: 972
+  height: 2000
+  alt: Finished oak door in a white painted frame
+  title: A warmer finish
+  text: With a finish on the oak and fresh paint around it, the grain turns a rich golden brown.
+- image: 05-up-close.jpg
+  width: 972
+  height: 2000
+  alt: Close view of a four-panel oak door
+  title: Up close
+  text: Four raised mouldings, one rail across the middle and plenty of grain.
+- image: 06-looking-up.jpg
+  width: 972
+  height: 2000
+  alt: Oak door seen from below
+  title: Looking up
+  text: From below, the light picks out the pattern in each panel.
+- image: 07-nearly-there.jpg
+  width: 972
+  height: 2000
+  alt: Oak door with steel hinges and handle above an unfinished floor
+  title: Nearly there
+  text: Hinges, handle and frame are in place. The floor is next in line.
+- image: 08-meeting-the-parquet.jpg
+  width: 972
+  height: 2000
+  alt: Oak door beside a herringbone parquet floor
+  title: Meeting the parquet
+  text: Warm oak and white woodwork beside a herringbone wooden floor.
+- image: 09-bathroom-door.jpg
+  width: 1125
+  height: 2000
+  alt: Top of a new oak door in a stripped door frame
+  title: The bathroom door
+  text: Another door hung, with the frame stripped and filled ready for paint.
+- image: 10-door-ajar.jpg
+  width: 1125
+  height: 2000
+  alt: New oak door standing open to a tiled bathroom
+  title: Left ajar
+  text: The new door opens onto white tiles and a hexagon floor.

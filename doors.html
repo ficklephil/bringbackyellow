@@ -1,0 +1,31 @@
+---
+layout: splash
+title: "Doors: new four-panel oak doors"
+description: "Fitting and finishing four-panel oak doors, from bare wood to a warm golden finish, in 10 photos."
+header:
+  og_image: /assets/images/doors/05-up-close.jpg
+  og_image_alt: "Close view of a four-panel oak door"
+permalink: /doors/
+---
+<div class="intro">
+  <h1>Doors</h1>
+  <!-- Heading paragraph: replace this placeholder with the real text -->
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+  Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+</div>
+
+{% for item in site.data.doors %}
+  {% assign src = '/assets/images/doors/' | append: item.image %}
+  <div class="{% cycle 'story', 'story story--flip' %}">
+    <a href="{{ src | relative_url }}"><img src="{{ src | relative_url }}" alt="{{ item.alt }}" width="{{ item.width }}" height="{{ item.height }}" {% unless forloop.first %}loading="lazy"{% endunless %}></a>
+    <div>
+      <h2>{{ item.title }}</h2>
+      <p>{{ item.text }}</p>
+    </div>
+  </div>
+{% endfor %}
