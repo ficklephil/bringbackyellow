@@ -1,15 +1,15 @@
 # One entry per room, shown in this order.
 # "slug" must match a folder name in assets/images/
-- name: Hallway
-  slug: hallway
-  page: /hallway/
-  cover: /assets/images/hallway/07-up-the-stairs.jpg
-  button: Step inside the hallway
 - name: Front Room
   slug: front-room
   page: /front-room/
   cover: /assets/images/front-room/03-table-football.jpg
   button: Take a look around the front room
+- name: Hallway
+  slug: hallway
+  page: /hallway/
+  cover: /assets/images/hallway/07-up-the-stairs.jpg
+  button: Step inside the hallway
 - name: Front Room Table
   slug: front-room-table
   # this room has its own page; the home page shows one photo linking to it
