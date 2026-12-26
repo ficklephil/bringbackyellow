@@ -12,6 +12,8 @@ main:
     url: "/front-room/"
   - title: "Front Room Table"
     url: "/front-room-table/"
+  - title: "Ground Floor Middle Room"
+    url: "/ground-floor-middle-room/"
   - title: "Kitchen"
     url: "/#kitchen"
   - title: "Middle Floor Bathroom"

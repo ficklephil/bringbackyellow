@@ -1,0 +1,43 @@
+# One entry per photo on the Ground Floor Middle Room page, shown in this order.
+- image: 01-through-the-doorway.jpg
+  width: 1125
+  height: 2000
+  alt: "View through a doorway to a mirror, a TV unit and a rug on a herringbone floor"
+  title: "Through the doorway"
+  text: "The view from the hall: an oval mirror on the chimney breast, a Kandinsky print below and a low white unit."
+- image: 02-tv-corner.jpg
+  width: 1125
+  height: 2000
+  alt: "TV on a white drawer unit with speakers, a tall plant and a brass chandelier"
+  title: "The TV corner"
+  text: "White drawers on wheels hold the TV, with a speaker on either side and a tall leafy plant by the chimney breast."
+- image: 03-rug-and-mirror.jpg
+  width: 1125
+  height: 2000
+  alt: "Grey bordered rug leading to a plant, floor lamp and oval mirror"
+  title: "Across the rug"
+  text: "A grey rug with a tasselled edge leads to the plant and floor lamp, with the double doors open beyond."
+- image: 04-nest-of-tables.jpg
+  width: 1125
+  height: 2000
+  alt: "Wooden nest of tables with curved legs and a jade plant"
+  title: "Nest of tables"
+  text: "A nest of wooden tables with curved legs holds a jade plant beside the orange sofa."
+- image: 05-fox-cushion.jpg
+  width: 1125
+  height: 2000
+  alt: "Orange sofa with a paisley throw and fox cushion below framed pictures"
+  title: "The fox cushion"
+  text: "A paisley throw, a fox in a flower crown and two framed pictures by the lamp."
+- image: 06-pink-evening.jpg
+  width: 1125
+  height: 2000
+  alt: "The room lit pink, looking through open doors to the next room"
+  title: "In the pink"
+  text: "With the lights turned pink, the open doors look through to the room next door."
+- image: 07-pictures-on-the-wall.jpg
+  width: 1125
+  height: 2000
+  alt: "Three framed pictures above a radiator and sofa in pink light"
+  title: "Pictures on the wall"
+  text: "Three white frames hang above the radiator, seen past the jade plant."
