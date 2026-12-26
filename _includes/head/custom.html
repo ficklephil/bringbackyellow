@@ -90,4 +90,12 @@
 <style>
   /* one size and weight for all text apart from the H1 and H2 headings */
   body *:not(h1, h2, h1 *, h2 *, i) { font-size: 1rem !important; font-weight: 400 !important; }
+  .footer-logo { display: flex; align-items: center; gap: 1rem; max-width: 1280px; margin: 0 auto; padding: 2rem 0 .75rem; }
+  .footer-logo__mark { display: block; height: 150px; width: auto; }
+  .footer-logo__name { display: block; width: 200px; height: auto; }
+  @media (min-width: 40.0625em) {
+    .footer-logo { gap: 1.75rem; }
+    .footer-logo__mark { height: 220px; }
+    .footer-logo__name { width: 340px; }
+  }
 </style>
