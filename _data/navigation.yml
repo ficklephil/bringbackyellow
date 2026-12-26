@@ -7,7 +7,7 @@ main:
   - title: "Loft Alcove Unit Build"
     url: "/loft-alcove-unit-build/"
   - title: "Front Room"
-    url: "/#front-room"
+    url: "/front-room/"
   - title: "Front Room Table"
     url: "/front-room-table/"
   - title: "Kitchen"

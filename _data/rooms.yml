@@ -13,6 +13,9 @@
   slug: hallway
 - name: Front Room
   slug: front-room
+  page: /front-room/
+  cover: /assets/images/front-room/03-table-football.jpg
+  button: Take a look around the front room
 - name: Front Room Table
   slug: front-room-table
   # this room has its own page; the home page shows one photo linking to it
