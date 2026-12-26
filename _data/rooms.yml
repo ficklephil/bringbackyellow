@@ -1,14 +1,5 @@
 # One entry per room, shown in this order.
 # "slug" must match a folder name in assets/images/
-- name: Loft
-  slug: loft
-- name: Loft Bathroom
-  slug: loft-bathroom
-- name: Loft Alcove Unit Build
-  slug: loft-alcove-unit-build
-  page: /loft-alcove-unit-build/
-  cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
-  button: See how the unit was built
 - name: Hallway
   slug: hallway
   page: /hallway/
@@ -25,33 +16,46 @@
   page: /front-room-table/
   cover: /assets/images/front-room-table/09-finished-table.jpg
   button: See how the table was made
-- name: Middle Room
-  slug: middle-room
-  page: /middle-room/
-  cover: /assets/images/middle-room/03-rug-and-mirror.jpg
-  button: Visit the middle room
-- name: Living Room
-  slug: living-room
 - name: Kitchen
   slug: kitchen
   page: /kitchen/
   cover: /assets/images/kitchen/08-finished-galley.jpg
   button: See the kitchen take shape
-- name: Dining Room
-  slug: dining-room
-- name: Bedroom
-  slug: bedroom
+- name: Middle Room
+  slug: middle-room
+  page: /middle-room/
+  cover: /assets/images/middle-room/03-rug-and-mirror.jpg
+  button: Visit the middle room
+- name: Extension
+  slug: extension
+  page: /extension/
+  button: Visit the extension
+- name: Loft
+  slug: loft
+- name: Loft Bathroom
+  slug: loft-bathroom
+- name: Loft Alcove Unit Build
+  slug: loft-alcove-unit-build
+  page: /loft-alcove-unit-build/
+  cover: /assets/images/loft-alcove-unit-build/08-on-wheels.jpg
+  button: See how the unit was built
 - name: Middle Floor Bathroom
   slug: middle-floor-bathroom
   page: /middle-floor-bathroom/
   cover: /assets/images/middle-floor-bathroom/05-basin-wall.jpg
   button: See the bathroom come together
-- name: Study
-  slug: study
-- name: Garden
-  slug: garden
 - name: Windows
   slug: windows
   page: /windows/
   cover: /assets/images/windows/01-a-pair-of-roses.jpg
   button: See the stained glass
+- name: Living Room
+  slug: living-room
+- name: Dining Room
+  slug: dining-room
+- name: Bedroom
+  slug: bedroom
+- name: Study
+  slug: study
+- name: Garden
+  slug: garden
