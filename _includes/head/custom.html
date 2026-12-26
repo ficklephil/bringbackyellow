@@ -9,28 +9,45 @@
   @font-face { font-family: 'Roboto'; font-style: italic; font-weight: 100 900; font-display: swap;
     src: url('{{ '/assets/fonts/roboto-latin-wght-italic.woff2' | relative_url }}') format('woff2'); unicode-range: U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
   body, h1, h2, h3, h4, h5, h6, button, input, select, textarea, .btn,
-  .masthead, .greedy-nav, .page__title, .page__lead, .page__content, .page__footer, .page__footer *:not(i), .page__footer-copyright, .mfp-wrap { font-family: 'Roboto', Arial, sans-serif; }
+  .masthead, .page__title, .page__lead, .page__content, .page__footer, .page__footer *:not(i), .page__footer-copyright, .mfp-wrap { font-family: 'Roboto', Arial, sans-serif; }
   body { font-weight: 400; }
   h1, .page__title { font-weight: 800; }
   h2, h3, h4, h5, h6 { font-weight: 700; }
-  .greedy-nav a, .btn { font-weight: 600; }
-  .greedy-nav a.site-title { font-weight: 800; }
+  .btn { font-weight: 600; }
   .intro p, .page__lead { font-weight: 300; }
   .page__footer, .page__footer-copyright { font-weight: 400; }
 </style>
 <style>
   html { scroll-behavior: smooth; }
   .masthead { background: #ffc914; border-bottom: 0; position: sticky; top: 0; }
-  .greedy-nav, .greedy-nav button, .greedy-nav .visible-links a { background: transparent; }
-  .greedy-nav .visible-links a:before { background: #211d12; }
-  /* menu button on small screens: dark lines on the yellow bar */
-  .greedy-nav__toggle .navicon, .greedy-nav__toggle .navicon:before, .greedy-nav__toggle .navicon:after { background: #211d12; }
-  .greedy-nav__toggle.close .navicon { background: transparent; }
+  .masthead { z-index: 20; }
+  .bby-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; position: relative; }
+  .bby-nav a, .bby-nav summary { color: #211d12; text-decoration: none; }
+  .bby-nav .site-title { margin-right: auto; text-transform: uppercase; }
+  .bby-nav__groups { display: flex; gap: 2rem; }
+  .bby-menu { position: relative; margin: 0; }
+  .bby-menu summary { cursor: pointer; list-style: none; padding: .25rem 0; }
+  .bby-menu summary::-webkit-details-marker { display: none; }
+  .bby-nav__groups summary::after { content: " \25BE"; }
+  .bby-menu ul { list-style: none; margin: 0; padding: 0; }
+  .bby-menu li { margin: 0; }
+  .bby-menu li a { display: block; padding: .5rem 1rem; white-space: nowrap; border-left: 4px solid transparent; }
+  .bby-menu li a:hover { background: #ffedb0; }
+  .bby-menu li a[aria-current="page"] { border-left-color: #211d12; background: #ffedb0; }
+  .bby-nav__groups ul, .bby-nav__sheet { position: absolute; right: 0; top: calc(100% + .5rem); background: #fffaf0; box-shadow: 0 6px 20px rgba(0,0,0,.2); border-radius: 6px; padding: .5rem 0; }
+  .bby-nav__burger { display: none; }
+  @media (max-width: 40em) {
+    .bby-nav__groups { display: none; }
+    .bby-nav__burger { display: block; position: static; }
+    .bby-nav__burger summary { padding: 0 .25rem; }
+    .bby-nav__sheet { left: 0; max-height: calc(100vh - 6rem); overflow-y: auto; }
+    .bby-nav__sheet p { margin: .5rem 1rem .25rem; text-transform: uppercase; }
+  }
   .page__footer, .page__footer a, .page__footer-copyright { color: #211d12; }
   .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; clear: both; }
   .gallery-grid a { display: block; }
   .gallery-grid img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-  .room { scroll-margin-top: 5rem; }
+  .room { scroll-margin-top: 6rem; }
   @media (max-width: 37.5em) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
   .room-cover { display: block; }
   .room-cover img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
@@ -57,8 +74,6 @@
 <style>
   /* every H1, including the banner title on the home page */
   h1, .page__title, .page__hero--overlay .page__title { font-size: 2.4rem; }
-  /* site name in the top bar */
-  .greedy-nav a.site-title { text-transform: uppercase; }
 </style>
 <style>
   /* one size and weight for all text apart from the H1 and H2 headings */

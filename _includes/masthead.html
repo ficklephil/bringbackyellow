@@ -1,0 +1,47 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <nav class="bby-nav" aria-label="Primary navigation">
+      <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.masthead_title | default: site.title | escape_once | strip }}</a>
+
+      <!-- wide screens: one drop-down per group -->
+      <div class="bby-nav__groups">
+        {% for group in site.data.navigation.main %}
+          <details class="bby-menu">
+            <summary>{{ group.title }}</summary>
+            <ul>
+              {% for link in group.children %}
+                <li><a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}{% if link.url contains '#' %} data-scroll-ignore{% endif %}>{{ link.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endfor %}
+      </div>
+
+      <!-- small screens: a single menu button -->
+      <details class="bby-menu bby-nav__burger">
+        <summary aria-label="Menu">&#9776;</summary>
+        <div class="bby-nav__sheet">
+          {% for group in site.data.navigation.main %}
+            <p>{{ group.title }}</p>
+            <ul>
+              {% for link in group.children %}
+                <li><a href="{{ link.url | relative_url }}"{% if link.url == page.url %} aria-current="page"{% endif %}{% if link.url contains '#' %} data-scroll-ignore{% endif %}>{{ link.title }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endfor %}
+        </div>
+      </details>
+    </nav>
+  </div>
+</div>
+<script>
+  // close an open menu on a click elsewhere, on a link, or on Escape
+  (function () {
+    var menus = document.querySelectorAll('.bby-menu');
+    function close(except) { menus.forEach(function (m) { if (m !== except) m.open = false; }); }
+    document.addEventListener('click', function (e) {
+      close(e.target.closest('a') ? null : e.target.closest('.bby-menu'));
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(null); });
+  })();
+</script>
