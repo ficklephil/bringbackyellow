@@ -1,7 +1,10 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <nav class="bby-nav" aria-label="Primary navigation">
-      <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.masthead_title | default: site.title | escape_once | strip }}</a>
+      <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+        <img class="site-title__icon" src="{{ '/assets/images/logo/icon.svg' | relative_url }}" alt="" width="40" height="40">
+        <img class="site-title__name" src="{{ '/assets/images/logo/wordmark.svg' | relative_url }}" alt="{{ site.title | escape }}">
+      </a>
 
       <!-- wide screens: one drop-down per group -->
       <div class="bby-nav__groups">
